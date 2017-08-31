@@ -17,8 +17,8 @@ basicly just type the data you want to make if your confused on how to give argu
 
 `ROM = {				--vPC line for command exec.`
 
- 0x01,0x00,0x00,0x4B		--01 LOAD A,0x4B(75) [Opcode, Length, REG, Value]
+` 0x01,0x00,0x00,0x4B		--01 LOAD A,0x4B(75) [Opcode, Length, REG, Value]`
 
-}`
+`}`
 
 if you need eny help explaining how this works you can contact the maker on the discord channel [here](https://discord.gg/PWAf8ek).
